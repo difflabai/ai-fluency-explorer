@@ -25,7 +25,7 @@ const SharedResultStats: React.FC<SharedResultStatsProps> = ({ result, difficult
   return (
     <div className="grid md:grid-cols-2 gap-6">
       {/* Overall Score Card */}
-      <Card className="bg-white shadow-sm">
+      <Card className="bg-white shadow-xs">
         <CardContent className="p-6">
           <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
             <Trophy className="h-5 w-5 text-yellow-500" />
@@ -45,7 +45,7 @@ const SharedResultStats: React.FC<SharedResultStatsProps> = ({ result, difficult
           
           {tier && (
             <div className="text-center">
-              <div className="inline-block px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 text-white font-semibold text-lg mb-3">
+              <div className="inline-block px-4 py-2 rounded-full bg-linear-to-r from-purple-500 to-blue-500 text-white font-semibold text-lg mb-3">
                 {tier.name}
               </div>
               <p className="text-sm text-gray-600">
@@ -57,7 +57,7 @@ const SharedResultStats: React.FC<SharedResultStatsProps> = ({ result, difficult
       </Card>
 
       {/* Score Breakdown Card */}
-      <Card className="bg-white shadow-sm">
+      <Card className="bg-white shadow-xs">
         <CardContent className="p-6">
           <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
             <Clock className="h-5 w-5 text-blue-500" />

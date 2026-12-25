@@ -24,10 +24,10 @@ const SharedResultHeader: React.FC<SharedResultHeaderProps> = ({ result, onShare
         </Button>
       </div>
       
-      <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg border border-purple-100">
+      <div className="bg-linear-to-r from-purple-50 to-blue-50 p-6 rounded-lg border border-purple-100">
         <div className="flex justify-between items-start">
           <div className="flex items-center gap-4">
-            <div className="bg-white p-3 rounded-full shadow-sm">
+            <div className="bg-white p-3 rounded-full shadow-xs">
               <Trophy className="h-6 w-6 text-purple-500" />
             </div>
             <div>

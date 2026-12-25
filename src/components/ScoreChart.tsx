@@ -8,6 +8,7 @@ import {
   Radar,
   Legend,
   Tooltip,
+  type TooltipContentProps,
 } from 'recharts';
 import { CategoryScore } from '@/utils/scoring';
 
@@ -16,7 +17,7 @@ interface ScoreChartProps {
 }
 
 // Custom tooltip component - shows full category name on hover
-const CustomTooltip = ({ active, payload }: any) => {
+const CustomTooltip = ({ active, payload }: Partial<TooltipContentProps>) => {
   if (active && payload && payload.length) {
     const data = payload[0];
     const fullName = data.payload?.fullName || data.name;
@@ -24,7 +25,7 @@ const CustomTooltip = ({ active, payload }: any) => {
       <div className="bg-white p-3 border border-gray-200 rounded-lg shadow-lg">
         <p className="font-semibold text-gray-900">{fullName}</p>
         <p className="text-purple-600">
-          Score: <span className="font-bold">{Math.round(data.value)}%</span>
+          Score: <span className="font-bold">{Math.round(Number(data.value))}%</span>
         </p>
       </div>
     );

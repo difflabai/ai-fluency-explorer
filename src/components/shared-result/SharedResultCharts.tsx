@@ -60,7 +60,7 @@ const SharedResultCharts: React.FC<SharedResultChartsProps> = ({ categoryScores 
   };
 
   return (
-    <Card className="bg-white shadow-sm">
+    <Card className="bg-white shadow-xs">
       <CardHeader className="pb-4">
         <div className="flex items-center justify-between">
           <CardTitle className="text-xl font-bold text-gray-900">
@@ -77,7 +77,7 @@ const SharedResultCharts: React.FC<SharedResultChartsProps> = ({ categoryScores 
 
       <CardContent className="space-y-6">
         {/* Radar Chart */}
-        <div className="bg-gradient-to-br from-purple-50 to-blue-50 rounded-lg p-4">
+        <div className="bg-linear-to-br from-purple-50 to-blue-50 rounded-lg p-4">
           <Suspense fallback={<ChartLoader />}>
             <ScoreChart categoryScores={categoryScores} />
           </Suspense>
@@ -103,7 +103,7 @@ const SharedResultCharts: React.FC<SharedResultChartsProps> = ({ categoryScores 
                     className="flex items-center justify-between p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
                   >
                     <div className="flex items-center gap-3">
-                      <div className="p-2 bg-white rounded-full shadow-sm">{Icon}</div>
+                      <div className="p-2 bg-white rounded-full shadow-xs">{Icon}</div>
                       <div>
                         <div className="font-medium text-gray-900 text-sm">
                           {category.categoryName}

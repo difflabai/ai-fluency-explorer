@@ -9,7 +9,7 @@ interface TableSkeletonProps {
 
 const TableSkeleton: React.FC<TableSkeletonProps> = ({ rows = 10 }) => {
   return (
-    <div className="bg-white shadow-sm rounded-lg overflow-hidden">
+    <div className="bg-white shadow-xs rounded-lg overflow-hidden">
       <Table>
         <TableHeader>
           <TableRow className="bg-gray-50">

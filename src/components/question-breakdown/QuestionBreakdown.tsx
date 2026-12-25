@@ -40,7 +40,7 @@ const QuestionBreakdown: React.FC<QuestionBreakdownProps> = ({
   }
 
   return (
-    <Card className="bg-white shadow-sm">
+    <Card className="bg-white shadow-xs">
       <CardHeader className="pb-4">
         <CardTitle className="text-xl font-bold text-gray-900 flex items-center gap-2">
           <BookOpen className="h-6 w-6 text-purple-500" />

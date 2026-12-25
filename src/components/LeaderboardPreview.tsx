@@ -44,7 +44,7 @@ const LeaderboardPreview: React.FC = () => {
   };
 
   return (
-    <Card className="bg-white shadow-sm overflow-hidden">
+    <Card className="bg-white shadow-xs overflow-hidden">
       <CardHeader className="bg-purple-50 pb-4">
         <CardTitle className="flex items-center gap-2 text-purple-700">
           <Trophy className="h-5 w-5" />
@@ -90,7 +90,7 @@ const LeaderboardPreview: React.FC = () => {
                     </TableCell>
                     <TableCell className="py-3 px-3">
                       <div className="flex items-center gap-2">
-                        <div className="flex-shrink-0 h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center">
+                        <div className="shrink-0 h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center">
                           {entry.is_test_data ? (
                             <Database className="h-3 w-3 text-blue-600" />
                           ) : (
