@@ -160,7 +160,7 @@ export const generateTestData = async (
       variant: 'destructive',
     });
 
-    throw new Error('Failed to generate test data');
+    throw new Error('Failed to generate test data', { cause: error });
   }
 };
 
@@ -222,6 +222,6 @@ export const cleanupTestData = async (): Promise<{ count: number }> => {
       variant: 'destructive',
     });
 
-    throw new Error('Failed to clean up test data');
+    throw new Error('Failed to clean up test data', { cause: error });
   }
 };

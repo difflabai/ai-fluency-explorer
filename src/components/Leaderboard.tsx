@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   fetchPaginatedLeaderboard,
   PaginatedLeaderboardResponse,
@@ -34,12 +34,7 @@ const Leaderboard: React.FC = () => {
   const [currentPage, setCurrentPage] = useState(1);
   const [pageSize, setPageSize] = useState(20);
 
-  // Load leaderboard whenever dependencies change
-  useEffect(() => {
-    loadLeaderboard();
-  }, [showTestData, currentPage, pageSize, sortConfig]);
-
-  const loadLeaderboard = async (showLoading = true) => {
+  const loadLeaderboard = useCallback(async (showLoading = true) => {
     if (showLoading) {
       setIsLoading(true);
     } else {
@@ -66,7 +61,13 @@ const Leaderboard: React.FC = () => {
       setIsLoading(false);
       setIsChangingPage(false);
     }
-  };
+  }, [showTestData, currentPage, pageSize, sortConfig]);
+
+  // Load leaderboard whenever dependencies change
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- starts a request and shows its loading state
+    loadLeaderboard();
+  }, [loadLeaderboard]);
 
   const handlePageChange = (page: number) => {
     setCurrentPage(page);

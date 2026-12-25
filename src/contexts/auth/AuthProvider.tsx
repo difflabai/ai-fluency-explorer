@@ -159,6 +159,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   // Update checkAdminStatus dependency when user changes
   useEffect(() => {
     if (user && !isCheckingAdmin) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- starts a request and shows its loading state
       checkAdminStatus();
     }
   }, [user?.id]);

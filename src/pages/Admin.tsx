@@ -1,5 +1,5 @@
 
-import React, { useState, useEffect } from 'react';
+import React, { useCallback, useState, useEffect } from 'react';
 import { useAuth } from '@/contexts/auth';
 import AccessDeniedAlert from '@/components/admin/AccessDeniedAlert';
 import { Button } from "@/components/ui/button";
@@ -16,12 +16,7 @@ const Admin: React.FC = () => {
   const [isChecking, setIsChecking] = useState(false);
   const [isInitialized, setIsInitialized] = useState<boolean | null>(null);
 
-  // Check database status on component mount
-  useEffect(() => {
-    checkDatabaseStatus();
-  }, []);
-
-  const checkDatabaseStatus = async () => {
+  const checkDatabaseStatus = useCallback(async () => {
     setIsChecking(true);
     try {
       // Add your database status check logic here
@@ -34,7 +29,13 @@ const Admin: React.FC = () => {
     } finally {
       setIsChecking(false);
     }
-  };
+  }, []);
+
+  // Check database status on component mount
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- starts a request and shows its loading state
+    checkDatabaseStatus();
+  }, [checkDatabaseStatus]);
 
   const handleJsonMigration = async () => {
     setIsLoading(true);
