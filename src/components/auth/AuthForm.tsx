@@ -395,7 +395,7 @@ const AuthForm: React.FC<AuthFormProps> = ({ redirectPath = '/' }) => {
           </Button>
         )}
         
-        <div className="mt-4 text-xs text-gray-500">
+        <div className="text-xs text-gray-500">
           Protected by enhanced security measures
         </div>
       </CardFooter>

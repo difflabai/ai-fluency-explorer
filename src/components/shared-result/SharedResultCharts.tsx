@@ -70,7 +70,7 @@ const SharedResultCharts: React.FC<SharedResultChartsProps> = ({ categoryScores 
             Avg: {averageScore}%
           </Badge>
         </div>
-        <p className="text-sm text-gray-600 mt-2">
+        <p className="text-sm text-gray-600">
           This radar chart visualizes your expertise across key AI knowledge domains.
         </p>
       </CardHeader>

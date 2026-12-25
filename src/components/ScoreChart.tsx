@@ -125,7 +125,7 @@ const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
             fill="#8b5cf6"
             fillOpacity={0.25}
             strokeWidth={3}
-            dot={{ fill: '#8b5cf6', strokeWidth: 2, r: 5 }}
+            dot={{ fill: '#8b5cf6', fillOpacity: 0.25, strokeWidth: 2, r: 5 }}
           />
           <Legend
             wrapperStyle={{

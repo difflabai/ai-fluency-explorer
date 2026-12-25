@@ -46,7 +46,7 @@ const QuestionBreakdown: React.FC<QuestionBreakdownProps> = ({
           <BookOpen className="h-6 w-6 text-purple-500" />
           Detailed Question Breakdown
         </CardTitle>
-        <p className="text-sm text-gray-600 mt-2">
+        <p className="text-sm text-gray-600">
           Explore your performance across different categories and difficulty levels.
         </p>
       </CardHeader>

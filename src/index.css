@@ -231,3 +231,13 @@ layer(base);
 .progress-value {
   @apply h-full bg-ai-purple transition-all duration-300 ease-out;
 }
+
+/*
+  Tailwind 4 puts the space-y gap under each child, and an inline label ignores
+  that margin. Keep the gap between a label and its field.
+*/
+@layer utilities {
+  .space-y-2 > label + * {
+    margin-top: 0.5rem;
+  }
+}
