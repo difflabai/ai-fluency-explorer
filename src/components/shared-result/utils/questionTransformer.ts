@@ -62,7 +62,7 @@ export const transformQuestionsWithCategories = async (
       'Unknown Category';
 
     // Use fresh explanation from database if available, otherwise use snapshot explanation
-    let explanation = '';
+    let explanation: string;
     const freshQuestion = question.dbId ? dbQuestions[question.dbId] : null;
 
     if (

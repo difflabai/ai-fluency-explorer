@@ -14,7 +14,7 @@ const TestHarness: React.FC = () => {
   const [isCleaning, setIsCleaning] = useState(false);
   const [generatedCount, setGeneratedCount] = useState(0);
   const [showConfigAdvanced, setShowConfigAdvanced] = useState(false);
-  const [config, setConfig] = useState<TestDataConfig>({
+  const [config, setConfig] = useState<TestDataConfig>(() => ({
     count: 10,
     scoreDistribution: 'random',
     usernamePattern: 'TestUser_',
@@ -24,7 +24,7 @@ const TestHarness: React.FC = () => {
     },
     minScore: 20,
     maxScore: 100
-  });
+  }));
 
   const handleGenerateTestData = async () => {
     if (!user || !isAdmin) {
