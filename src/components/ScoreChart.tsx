@@ -15,6 +15,23 @@ interface ScoreChartProps {
   categoryScores: CategoryScore[];
 }
 
+// Custom tooltip component - shows full category name on hover
+const CustomTooltip = ({ active, payload }: any) => {
+  if (active && payload && payload.length) {
+    const data = payload[0];
+    const fullName = data.payload?.fullName || data.name;
+    return (
+      <div className="bg-white p-3 border border-gray-200 rounded-lg shadow-lg">
+        <p className="font-semibold text-gray-900">{fullName}</p>
+        <p className="text-purple-600">
+          Score: <span className="font-bold">{Math.round(data.value)}%</span>
+        </p>
+      </div>
+    );
+  }
+  return null;
+};
+
 const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
   // Mapping from full category names to abbreviated display names for the chart
   const categoryDisplayNames: Record<string, string> = {
@@ -66,23 +83,6 @@ const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
       }
     });
   }
-
-  // Custom tooltip component - shows full category name on hover
-  const CustomTooltip = ({ active, payload }: any) => {
-    if (active && payload && payload.length) {
-      const data = payload[0];
-      const fullName = data.payload?.fullName || data.name;
-      return (
-        <div className="bg-white p-3 border border-gray-200 rounded-lg shadow-lg">
-          <p className="font-semibold text-gray-900">{fullName}</p>
-          <p className="text-purple-600">
-            Score: <span className="font-bold">{Math.round(data.value)}%</span>
-          </p>
-        </div>
-      );
-    }
-    return null;
-  };
 
   return (
     <div className="w-full" style={{ height: '400px' }}>

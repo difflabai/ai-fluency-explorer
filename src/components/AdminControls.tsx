@@ -1,5 +1,5 @@
 
-import React, { useState, useEffect } from 'react';
+import React, { useCallback, useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Database, Loader2 } from 'lucide-react';
@@ -25,14 +25,7 @@ const AdminControls: React.FC = () => {
   const [migrationLogs, setMigrationLogs] = useState<string[]>([]);
   const [permissionError, setPermissionError] = useState<string | null>(null);
   
-  // Check database status on mount
-  useEffect(() => {
-    if (isAdmin) {
-      checkDatabaseStatus();
-    }
-  }, [isAdmin]);
-  
-  const checkDatabaseStatus = async () => {
+  const checkDatabaseStatus = useCallback(async () => {
     setIsChecking(true);
     setPermissionError(null);
     
@@ -66,7 +59,15 @@ const AdminControls: React.FC = () => {
     } finally {
       setIsChecking(false);
     }
-  };
+  }, []);
+  
+  // Check database status on mount
+  useEffect(() => {
+    if (isAdmin) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- starts a request and shows its loading state
+      checkDatabaseStatus();
+    }
+  }, [isAdmin, checkDatabaseStatus]);
   
   const setupLogCaptureWrapper = () => {
     return setupLogCapture(setMigrationLogs);

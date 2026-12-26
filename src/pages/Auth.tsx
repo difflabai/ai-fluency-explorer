@@ -25,6 +25,7 @@ const AuthPage: React.FC = () => {
     // Check if the URL contains a reset password hash
     const hash = window.location.hash;
     if (hash && hash.includes('type=recovery')) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- must run after mount, so a signed-in visitor is sent home first
       setIsResetFlow(true);
     }
   }, []);
