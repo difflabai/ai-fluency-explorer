@@ -16,9 +16,9 @@ An interactive platform to test and evaluate understanding of AI concepts throug
 
 | Layer     | Technology                  |
 | --------- | --------------------------- |
-| Framework | React 18 + TypeScript       |
+| Framework | React 19 + TypeScript       |
 | Build     | Vite 8 (SWC)                |
-| Styling   | TailwindCSS + shadcn-ui     |
+| Styling   | TailwindCSS 4 + shadcn-ui   |
 | State     | React Query + React Context |
 | Backend   | Supabase (Postgres, Auth)   |
 | Charts    | Recharts                    |

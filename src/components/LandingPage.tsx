@@ -59,7 +59,7 @@ const LandingPage: React.FC<LandingPageProps> = ({
       {/* Main content grid with test options */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
         {/* Quick Start - Curated 10-question intro assessment */}
-        <Card className="card-hover-effect rounded-xl overflow-hidden shadow-sm border-2 border-green-200 bg-green-50">
+        <Card className="card-hover-effect rounded-xl overflow-hidden shadow-xs border-2 border-green-200 bg-green-50">
           <CardContent className="p-6">
             <div className="mb-4 flex items-center gap-3">
               <div className="p-2 rounded-lg bg-green-100">
@@ -75,11 +75,11 @@ const LandingPage: React.FC<LandingPageProps> = ({
             </p>
             <ul className="space-y-2 mb-6 text-sm">
               <li className="flex items-center gap-2">
-                <CheckCircle className="h-4 w-4 text-green-500 flex-shrink-0" />
+                <CheckCircle className="h-4 w-4 text-green-500 shrink-0" />
                 <span className="text-gray-700">10 curated questions</span>
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle className="h-4 w-4 text-green-500 flex-shrink-0" />
+                <CheckCircle className="h-4 w-4 text-green-500 shrink-0" />
                 <span className="text-gray-700">All 4 skill categories</span>
               </li>
             </ul>
@@ -94,7 +94,7 @@ const LandingPage: React.FC<LandingPageProps> = ({
         </Card>
 
         {/* Quick Assessment */}
-        <Card className="card-hover-effect rounded-xl overflow-hidden shadow-sm border border-gray-100">
+        <Card className="card-hover-effect rounded-xl overflow-hidden shadow-xs border border-gray-100">
           <CardContent className="p-6">
             <div className="mb-4 flex items-center gap-3">
               <div className="p-2 rounded-lg bg-purple-100">
@@ -108,11 +108,11 @@ const LandingPage: React.FC<LandingPageProps> = ({
             </p>
             <ul className="space-y-2 mb-6 text-sm">
               <li className="flex items-center gap-2">
-                <CheckCircle className="h-4 w-4 text-purple-500 flex-shrink-0" />
+                <CheckCircle className="h-4 w-4 text-purple-500 shrink-0" />
                 <span className="text-gray-700">50 true/false questions</span>
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle className="h-4 w-4 text-purple-500 flex-shrink-0" />
+                <CheckCircle className="h-4 w-4 text-purple-500 shrink-0" />
                 <span className="text-gray-700">Takes ~15-20 minutes</span>
               </li>
             </ul>
@@ -127,7 +127,7 @@ const LandingPage: React.FC<LandingPageProps> = ({
         </Card>
 
         {/* Comprehensive Test */}
-        <Card className="card-hover-effect rounded-xl overflow-hidden shadow-sm border border-gray-100">
+        <Card className="card-hover-effect rounded-xl overflow-hidden shadow-xs border border-gray-100">
           <CardContent className="p-6">
             <div className="mb-4 flex items-center gap-3">
               <div className="p-2 rounded-lg bg-blue-100">
@@ -141,11 +141,11 @@ const LandingPage: React.FC<LandingPageProps> = ({
             </p>
             <ul className="space-y-2 mb-6 text-sm">
               <li className="flex items-center gap-2">
-                <CheckCircle className="h-4 w-4 text-blue-500 flex-shrink-0" />
+                <CheckCircle className="h-4 w-4 text-blue-500 shrink-0" />
                 <span className="text-gray-700">240 questions assessment</span>
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle className="h-4 w-4 text-blue-500 flex-shrink-0" />
+                <CheckCircle className="h-4 w-4 text-blue-500 shrink-0" />
                 <span className="text-gray-700">Takes ~2 hours to complete</span>
               </li>
             </ul>
@@ -205,7 +205,7 @@ const LandingPage: React.FC<LandingPageProps> = ({
       </div>
 
       {/* New test introduction and results example section */}
-      <div className="bg-purple-50 rounded-2xl p-8 shadow-sm">
+      <div className="bg-purple-50 rounded-2xl p-8 shadow-xs">
         <h2 className="text-2xl font-bold mb-6 text-center">
           Understanding Your Test Results
         </h2>
@@ -224,21 +224,21 @@ const LandingPage: React.FC<LandingPageProps> = ({
             </p>
             <ul className="space-y-3 mb-4">
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" />
+                <CheckCircle className="h-5 w-5 text-green-500 shrink-0 mt-0.5" />
                 <span className="text-gray-700">
                   <span className="font-medium">Personalized Assessment:</span>{' '}
                   Questions adapt based on your knowledge level
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" />
+                <CheckCircle className="h-5 w-5 text-green-500 shrink-0 mt-0.5" />
                 <span className="text-gray-700">
                   <span className="font-medium">Comprehensive Analysis:</span> Detailed
                   breakdown of strengths and areas for improvement
                 </span>
               </li>
               <li className="flex items-start gap-2">
-                <CheckCircle className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" />
+                <CheckCircle className="h-5 w-5 text-green-500 shrink-0 mt-0.5" />
                 <span className="text-gray-700">
                   <span className="font-medium">Tier Classification:</span> Discover
                   where you fall on the AI fluency spectrum

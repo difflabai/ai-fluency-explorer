@@ -66,7 +66,7 @@ const LeaderboardTableRow: React.FC<LeaderboardTableRowProps> = ({
       </TableCell>
       <TableCell>
         <div className="flex items-center">
-          <div className="flex-shrink-0 h-8 w-8 bg-purple-100 rounded-full flex items-center justify-center">
+          <div className="shrink-0 h-8 w-8 bg-purple-100 rounded-full flex items-center justify-center">
             {entry.is_test_data ? (
               <Database className="h-4 w-4 text-blue-600" />
             ) : (

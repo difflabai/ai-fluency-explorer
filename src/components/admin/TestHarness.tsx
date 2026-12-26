@@ -87,7 +87,7 @@ const TestHarness: React.FC = () => {
   };
 
   return (
-    <Card className="w-full shadow-sm">
+    <Card className="w-full shadow-xs">
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
           <Database className="h-5 w-5" /> Test Data Generator
