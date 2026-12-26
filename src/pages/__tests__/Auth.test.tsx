@@ -31,12 +31,12 @@ describe('AuthPage with a recovery link in the URL hash', () => {
   it('sends a signed-in visitor home, so the link cannot change their password', () => {
     auth.user = { id: 'account-b' };
     openAuthPage();
-    expect(screen.getByText('Home')).toBeInTheDocument();
-    expect(screen.queryByLabelText('New Password')).not.toBeInTheDocument();
+    expect(screen.getByText('Home')).toBeTruthy();
+    expect(screen.queryByLabelText('New Password')).toBeNull();
   });
 
   it('shows the new password form to a signed-out visitor', () => {
     openAuthPage();
-    expect(screen.getByLabelText('New Password')).toBeInTheDocument();
+    expect(screen.getByLabelText('New Password')).toBeTruthy();
   });
 });
