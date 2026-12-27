@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import AuthForm from '@/components/auth/AuthForm';
 import { useAuth } from '@/contexts/auth';
 import { Navigate, useLocation } from 'react-router-dom';
@@ -17,11 +17,19 @@ const AuthPage: React.FC = () => {
   const [newPassword, setNewPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [resetLoading, setResetLoading] = useState(false);
-  // The URL hash marks a password recovery link
-  const [isResetFlow] = useState(() => window.location.hash.includes('type=recovery'));
+  const [isResetFlow, setIsResetFlow] = useState(false);
   
   const from = (location.state as any)?.from?.pathname || '/';
   
+  useEffect(() => {
+    // Check if the URL contains a reset password hash
+    const hash = window.location.hash;
+    if (hash && hash.includes('type=recovery')) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- must run after mount, so a signed-in visitor is sent home first
+      setIsResetFlow(true);
+    }
+  }, []);
+
   const handlePasswordReset = async (e: React.FormEvent) => {
     e.preventDefault();
     
