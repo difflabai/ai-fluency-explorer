@@ -77,7 +77,7 @@ const SharedResultCharts: React.FC<SharedResultChartsProps> = ({ categoryScores 
 
       <CardContent className="space-y-6">
         {/* Radar Chart */}
-        <div className="bg-linear-to-br from-purple-50 to-blue-50 rounded-lg p-4">
+        <div className="bg-linear-to-br from-purple-50 to-blue-50 rounded-lg py-4 -mx-4 px-1 sm:mx-0 sm:px-4">
           <Suspense fallback={<ChartLoader />}>
             <ScoreChart categoryScores={categoryScores} />
           </Suspense>

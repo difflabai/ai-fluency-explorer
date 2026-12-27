@@ -8,6 +8,7 @@ import {
   Radar,
   Legend,
   Tooltip,
+  useChartWidth,
   type TooltipContentProps,
 } from 'recharts';
 import { CategoryScore } from '@/utils/scoring';
@@ -32,6 +33,21 @@ const CustomTooltip = ({ active, payload }: Partial<TooltipContentProps>) => {
   }
   return null;
 };
+
+function ScoreScale() {
+  const width = useChartWidth() ?? 0;
+
+  // Five labels need at least 12px per interval after the chart margins.
+  return (
+    <PolarRadiusAxis
+      angle={90}
+      domain={[0, 100]}
+      tick={{ fill: '#9ca3af', fontSize: 10 }}
+      tickCount={width < 250 ? 3 : 5}
+      axisLine={false}
+    />
+  );
+}
 
 const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
   // Mapping from full category names to abbreviated display names for the chart
@@ -86,7 +102,7 @@ const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
   }
 
   return (
-    <div className="w-full" style={{ height: '400px' }}>
+    <div className="h-72 w-full sm:h-[400px]">
       <ResponsiveContainer width="100%" height="100%">
         <RadarChart
           data={chartData}
@@ -103,20 +119,11 @@ const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
               fontSize: 12,
               fontWeight: 500,
             }}
+            tickSize={12}
             tickLine={false}
             axisLine={false}
           />
-          <PolarRadiusAxis
-            angle={90}
-            domain={[0, 100]}
-            tick={{
-              fill: '#9ca3af',
-              fontSize: 10,
-            }}
-            tickCount={5}
-            axisLine={false}
-            tickFormatter={(value) => `${value}`}
-          />
+          <ScoreScale />
           <Tooltip content={<CustomTooltip />} />
           <Radar
             name="Your Score (%)"
@@ -130,6 +137,8 @@ const ScoreChart: React.FC<ScoreChartProps> = ({ categoryScores }) => {
           <Legend
             wrapperStyle={{
               paddingTop: '20px',
+              width: '100%',
+              left: 0,
             }}
             formatter={() => (
               <span className="text-purple-600 text-sm font-semibold">
