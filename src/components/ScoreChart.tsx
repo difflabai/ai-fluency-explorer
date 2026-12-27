@@ -42,7 +42,14 @@ function ScoreScale() {
     <PolarRadiusAxis
       angle={90}
       domain={[0, 100]}
-      tick={{ fill: '#9ca3af', fontSize: 10 }}
+      tick={{
+        fill: '#64748b',
+        fontSize: 10,
+        dx: 8,
+        stroke: '#fff',
+        strokeWidth: 2,
+        paintOrder: 'stroke',
+      }}
       tickCount={width < 250 ? 3 : 5}
       axisLine={false}
     />
