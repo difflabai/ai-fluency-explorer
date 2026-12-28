@@ -20,13 +20,13 @@ An interactive AI fluency assessment platform built with React + TypeScript + Su
 
 | Layer     | Technology                                                      |
 | --------- | --------------------------------------------------------------- |
-| Framework | React 18.3 + TypeScript 6.0                                     |
+| Framework | React 19 + TypeScript 6.0                                       |
 | Build     | Vite 8 (SWC)                                                    |
-| Styling   | TailwindCSS 3.4 + shadcn-ui (Radix)                             |
+| Styling   | TailwindCSS 4 + shadcn-ui (Radix)                               |
 | Routing   | React Router DOM 7.x                                            |
 | State     | React Context (auth) + React Query 5.x (server) + hooks (local) |
 | Backend   | Supabase (Postgres, Auth, Edge Functions)                       |
-| Charts    | Recharts 2.x                                                    |
+| Charts    | Recharts 3.x                                                    |
 | Forms     | React Hook Form + Zod                                           |
 
 ---

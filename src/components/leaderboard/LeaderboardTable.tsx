@@ -27,7 +27,7 @@ const LeaderboardTable: React.FC<LeaderboardTableProps> = ({
   const handleSort = createSortHandler(sortConfig, setSortConfig);
 
   return (
-    <div className="bg-white shadow-sm rounded-lg overflow-hidden">
+    <div className="bg-white shadow-xs rounded-lg overflow-hidden">
       <Table>
         <TableHeader>
           <TableRow className="bg-gray-50">

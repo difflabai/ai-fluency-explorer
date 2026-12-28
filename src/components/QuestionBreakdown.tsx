@@ -201,7 +201,7 @@ const QuestionBreakdown: React.FC<QuestionBreakdownProps> = ({
 
   if (!isExpanded) {
     return (
-      <Card className="bg-white shadow-sm">
+      <Card className="bg-white shadow-xs">
         <CardContent className="p-6">
           <div className="flex items-center justify-between">
             <div>
@@ -223,7 +223,7 @@ const QuestionBreakdown: React.FC<QuestionBreakdownProps> = ({
   }
 
   return (
-    <Card className="bg-white shadow-sm">
+    <Card className="bg-white shadow-xs">
       <CardHeader>
         <div className="flex items-center justify-between">
           <CardTitle className="text-lg">Detailed Question Breakdown</CardTitle>
