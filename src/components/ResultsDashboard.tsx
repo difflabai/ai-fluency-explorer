@@ -74,7 +74,7 @@ const ResultsDashboard: React.FC<ResultsDashboardProps> = ({
 
       <div className="flex flex-col gap-8">
         {/* Main results card with score and tier */}
-        <Card className="overflow-hidden bg-white shadow-sm">
+        <Card className="overflow-hidden bg-white shadow-xs">
           <CardContent className="p-6">
             <div className="flex items-center gap-2 mb-2">
               <Trophy className="h-6 w-6 text-yellow-500" />
@@ -169,7 +169,7 @@ const ResultsDashboard: React.FC<ResultsDashboardProps> = ({
         {/* Lower cards section */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Skill Distribution chart */}
-          <Card className="bg-white shadow-sm">
+          <Card className="bg-white shadow-xs">
             <CardContent className="p-6">
               <div className="flex items-center gap-2 mb-4">
                 <Clock className="h-5 w-5 text-gray-600" />
@@ -182,7 +182,7 @@ const ResultsDashboard: React.FC<ResultsDashboardProps> = ({
           </Card>
 
           {/* Share results */}
-          <Card className="bg-white shadow-sm">
+          <Card className="bg-white shadow-xs">
             <CardContent className="p-6">
               <ShareResults result={result} />
 

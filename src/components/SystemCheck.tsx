@@ -41,7 +41,7 @@ const SystemCheck: React.FC = () => {
   
   return (
     <div className="space-y-8">
-      <Card className="w-full max-w-4xl mx-auto shadow-sm">
+      <Card className="w-full max-w-4xl mx-auto shadow-xs">
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
             System Diagnostic

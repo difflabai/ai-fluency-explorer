@@ -59,7 +59,7 @@ const sampleResults: SampleResultProps[] = [
 
 const SampleResultCard: React.FC<{ result: SampleResultProps }> = ({ result }) => {
   return (
-    <div className="bg-white p-5 rounded-xl border border-gray-100 shadow-sm w-full">
+    <div className="bg-white p-5 rounded-xl border border-gray-100 shadow-xs w-full">
       <h3 className="text-lg font-semibold mb-3 flex items-center gap-2">
         <Trophy className="h-5 w-5 text-yellow-500" />
         Sample Results Overview
