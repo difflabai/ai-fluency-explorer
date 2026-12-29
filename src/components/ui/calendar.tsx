@@ -29,7 +29,7 @@ function Calendar({
         month: "space-y-4",
         month_caption: "flex h-7 items-center justify-center",
         caption_label: "text-sm font-medium",
-        nav: "absolute inset-x-1 top-0 z-10 flex h-7 items-center justify-between",
+        nav: "pointer-events-none absolute inset-x-1 top-0 z-10 flex h-7 items-center justify-between [&>button]:pointer-events-auto",
         button_previous: cn(
           buttonVariants({ variant: "outline" }),
           "h-7 w-7 bg-transparent p-0 opacity-50 hover:opacity-100"

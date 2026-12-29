@@ -24,6 +24,10 @@ An interactive platform to test and evaluate understanding of AI concepts throug
 | Charts    | Recharts                    |
 | Testing   | Vitest                      |
 
+### Supported Browsers
+
+Chrome 111+, Safari 16.4+, and Firefox 128+, the minimums for TailwindCSS 4.
+
 ## Getting Started
 
 ### Prerequisites
